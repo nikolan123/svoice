@@ -423,8 +423,7 @@ async def asr_endpoint(request: Request):
 @app.get("/dash")
 async def dashboard(request: Request):
     """Render the dashboard page."""
-    return templates.TemplateResponse("dashboard.html", {
-        "request": request,
+    return templates.TemplateResponse(request, "dashboard.html", {
         "tools": AVAILABLE_TOOLS,
         "recent_queries": list(reversed(recent_queries)),
         "stats": last_request_stats,
