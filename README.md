@@ -15,6 +15,7 @@ A custom server for S Voice that makes it work again locally. Works with S Voice
     <li>11.2.2.0.32948 (r1) on S3 Mini (I8200)</li>
     <li>11.2.2.0.32564 (r1) on S3 Neo (I9301I)</li>
     <li>11.2.2.0.33209 (r1) on S4 Mini (I9195)</li>
+    <li>11.0.0.2.34489 (r1) on Tab 3 Lite (T110) (needed URL change in svoiceredir.py)</li>
   </ul>
 </details>
 
